@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "The AI-Native Program Operating System"
-date: 2026-12-01
+date: 2026-11-25
 description: "TPM work is gather, verify, and communicate. Here is the operating system I use: seven gated flows, a claims ledger, and a five-day plan to build your own."
 tags: [tpm, ai, tools, program-management]
 slug: ai-native-program-operating-system
