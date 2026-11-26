@@ -307,3 +307,178 @@ footer a:hover { color: var(--accent-hi); }
   }
   .nav-links { gap: 1.25rem; flex-wrap: wrap; }
 }
+
+
+/* Footer social */
+footer {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.footer-social {
+  display: flex;
+  gap: 1.1rem;
+}
+.footer-social a { letter-spacing: 0.04em; }
+
+/* Homepage / start intro */
+.home-intro, .start-intro, .error-page {
+  margin-bottom: 3.5rem;
+}
+.home-intro h1,
+.start-intro h1,
+.error-page h1 {
+  font-size: 2rem;
+  font-weight: 800;
+  line-height: 1.18;
+  letter-spacing: -0.03em;
+  margin-bottom: 1rem;
+  color: var(--text);
+}
+.eyebrow {
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: var(--dim);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  margin-bottom: 0.85rem;
+}
+.lede {
+  font-size: 1.05rem;
+  color: var(--muted);
+  line-height: 1.6;
+  max-width: 40rem;
+}
+.lede a,
+.text-link {
+  color: var(--accent-hi);
+  text-decoration: none;
+  border-bottom: 1px solid var(--border);
+}
+.lede a:hover,
+.text-link:hover {
+  color: #fff;
+  border-color: var(--accent-hi);
+}
+
+.start-section {
+  margin: 0 0 3rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--border);
+}
+.start-section .post-list li:last-child { border-bottom: none; }
+.start-section .post-list { margin-bottom: 0; }
+.start-section h2 {
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: var(--dim);
+  margin-bottom: 1.25rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+}
+.start-section p {
+  color: #d4dff0;
+  margin-bottom: 1rem;
+}
+.social-links {
+  display: flex;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+.social-links a {
+  color: var(--accent-hi);
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  border-bottom: 1px solid var(--border);
+}
+.social-links a:hover {
+  color: #fff;
+  border-color: var(--accent-hi);
+}
+
+/* Signup */
+.signup {
+  margin: 3rem 0 0;
+  padding: 1.5rem 1.5rem 1.4rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+.signup h2 {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text);
+  margin: 0 0 0.5rem;
+  letter-spacing: -0.01em;
+}
+.signup p {
+  color: var(--muted);
+  font-size: 0.92rem;
+  margin-bottom: 1.1rem;
+  line-height: 1.55;
+}
+.signup-form {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+.signup-form input[type="email"] {
+  flex: 1 1 14rem;
+  font: inherit;
+  font-size: 0.95rem;
+  color: var(--text);
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 0.65rem 0.8rem;
+}
+.signup-form input[type="email"]::placeholder { color: var(--dim); }
+.signup-form input[type="email"]:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+.signup-form button {
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: #050b14;
+  background: var(--accent-hi);
+  border: none;
+  border-radius: 4px;
+  padding: 0.65rem 1.1rem;
+  cursor: pointer;
+}
+.signup-form button:hover { background: #fff; }
+.signup-form input:disabled,
+.signup-form button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+.signup-note {
+  margin: 0.85rem 0 0 !important;
+  font-size: 0.8rem !important;
+  color: var(--dim) !important;
+}
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+@media (max-width: 600px) {
+  .home-intro h1,
+  .start-intro h1,
+  .error-page h1 { font-size: 1.5rem; }
+  footer { flex-direction: column; gap: 0.75rem; }
+}

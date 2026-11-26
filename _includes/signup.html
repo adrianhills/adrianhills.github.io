@@ -1,0 +1,37 @@
+{% comment %}
+  Provider-agnostic email signup.
+
+  Adrian has not picked a newsletter provider yet. This form is wired to
+  site.signup_action in _config.yml, which is a PLACEHOLDER URL until a
+  provider is chosen. Do not submit it as-is.
+
+  When you pick a provider, do three things:
+  1. Set `signup_action` in _config.yml to that provider's form action URL.
+  2. Set `signup_email_field` to the field name they expect
+     (Buttondown: email; ConvertKit/Kit: email_address; Mailchimp: EMAIL).
+  3. If the provider needs hidden fields (Mailchimp's honeypot is the usual
+     case), add them inside the form below, marked with the provider name.
+
+  Action URL examples (replace the tokens):
+  - Buttondown: https://buttondown.com/api/emails/embed-subscribe/YOUR_USERNAME
+  - ConvertKit / Kit: https://app.convertkit.com/forms/FORM_ID/subscriptions
+  - Mailchimp: the action attribute from the embed code Mailchimp gives you
+{% endcomment %}
+{% assign signup_action = site.signup_action | default: "https://PLACEHOLDER.invalid/replace-with-provider-form-action" %}
+{% assign signup_email_name = site.signup_email_field | default: "email" %}
+{% assign signup_is_placeholder = false %}
+{% if signup_action contains "PLACEHOLDER" %}
+  {% assign signup_is_placeholder = true %}
+{% endif %}
+<section class="signup" id="signup">
+  <h2>Get the next article</h2>
+  <p>New writing on AI program management, sent to your inbox. No agency, no feed to please.</p>
+  <form class="signup-form" action="{{ signup_action }}" method="post" accept-charset="utf-8"{% if signup_is_placeholder %} data-signup-placeholder="true"{% endif %}>
+    <label class="visually-hidden" for="signup-email">Email address</label>
+    <input id="signup-email" type="email" name="{{ signup_email_name }}" autocomplete="email" required placeholder="you@example.com"{% if signup_is_placeholder %} disabled{% endif %}>
+    <button type="submit"{% if signup_is_placeholder %} disabled{% endif %}>Subscribe</button>
+  </form>
+  {% if signup_is_placeholder %}
+  <p class="signup-note">Signup isn't connected yet. The form is ready — set the provider action URL in _config.yml when you pick one.</p>
+  {% endif %}
+</section>

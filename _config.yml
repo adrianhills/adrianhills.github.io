@@ -1,6 +1,8 @@
 title: Adrian Hills
-description: TPM operating systems, AI-enabled program management, and senior-altitude career moves.
-author: Adrian Hills
+description: "AI program management for TPMs — frameworks and AI workflows for running programs, from Adrian Hills (AIPGM)."
+author:
+  name: Adrian Hills
+  twitter: aipgmhq
 email: adrianhills@gmail.com
 url: "https://adrianhills.github.io"
 baseurl: ""
@@ -10,12 +12,47 @@ permalink: /writing/:year/:slug/
 markdown: kramdown
 highlighter: rouge
 
-# GitHub Pages safe plugins
+# GitHub Pages safe plugins (jekyll-sitemap 1.4.0 is on the Pages whitelist:
+# https://pages.github.com/versions/ and pages-gem PLUGIN_WHITELIST)
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
+  - jekyll-sitemap
+
+twitter:
+  username: aipgmhq
+  card: summary_large_image
+
+social:
+  name: Adrian Hills
+  links:
+    - https://x.com/aipgmhq
+    - https://www.instagram.com/aipgmhq/
+    - https://www.tiktok.com/@aipgmhq
+    - https://github.com/adrianhills
+
+# Email signup (provider not chosen yet).
+# Replace signup_action with the form action URL from your provider, then
+# add any hidden fields that provider requires in _includes/signup.html.
+#   Buttondown:  https://buttondown.com/api/emails/embed-subscribe/YOUR_USERNAME
+#                email field name: email
+#   ConvertKit / Kit: https://app.convertkit.com/forms/FORM_ID/subscriptions
+#                email field name: email_address
+#   Mailchimp:   the action URL from the embedded form they generate
+#                email field name: EMAIL  (also add Mailchimp's hidden honeypot field)
+signup_action: "https://PLACEHOLDER.invalid/replace-with-provider-form-action"
+signup_email_field: "email"
+
+# Don't list raw assets (carousel mockups, scripts) in the sitemap.
+defaults:
+  - scope:
+      path: "assets"
+    values:
+      sitemap: false
 
 exclude:
   - README.md
   - Gemfile
   - Gemfile.lock
+  - vendor
+  - .bundle

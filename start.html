@@ -1,0 +1,46 @@
+---
+layout: default
+title: Start here
+description: "AIPGM is AI program management for TPMs. Writing, frameworks, and a 20-skill Claude Code hub from Adrian Hills."
+permalink: /start/
+---
+<section class="start-intro">
+  <p class="eyebrow">AIPGM</p>
+  <h1>AI program management for TPMs</h1>
+  <p class="lede">I'm Adrian Hills. I write about the operating systems that run programs — planning, risk, decisions — and the AI workflows I use to do the work. This page is the starting point: the writing, the skills, and a way to get the next article.</p>
+</section>
+
+<section class="start-section">
+  <h2>Writing</h2>
+  <ul class="post-list">
+    {% for post in site.posts %}
+    <li>
+      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+      <div class="meta">
+        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>
+      </div>
+      {% if post.description %}
+      <div class="excerpt">{{ post.description }}</div>
+      {% endif %}
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="start-section">
+  <h2>Skills</h2>
+  <p>A live hub of 20 Claude Code skills that cover the program lifecycle, the chains they form, and how they run on events and on a schedule.</p>
+  <p><a class="text-link" href="https://adrianhills.github.io/ai-pgm/">Open the ai-pgm skills hub →</a></p>
+</section>
+
+<section class="start-section">
+  <h2>Follow along</h2>
+  <p>New writing and short videos go out under @aipgmhq.</p>
+  <p class="social-links">
+    <a href="https://x.com/aipgmhq" rel="me noopener" target="_blank">X</a>
+    <a href="https://www.instagram.com/aipgmhq/" rel="me noopener" target="_blank">Instagram</a>
+    <a href="https://www.tiktok.com/@aipgmhq" rel="me noopener" target="_blank">TikTok</a>
+  </p>
+</section>
+
+{% include signup.html %}
