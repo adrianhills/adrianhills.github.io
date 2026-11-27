@@ -25,11 +25,15 @@ Short essays, each built to be used in a real meeting:
 - [Front-Load: What I Do in a Program's First Two Weeks](/writing/2026/front-load-first-two-weeks/) — the five things I want answered before the build ramps up.
 - [Clear or Unclear? Score a Project Before You Staff It](/writing/2026/clear-or-unclear-project/) — a two-number diagnostic that decides what kind of team to ask for.
 - [The AI-Native Program Operating System](/writing/2026/ai-native-program-operating-system/) — seven gated flows, a claims ledger, and a five-day plan to build your own.
-- [Bring a menu, not a problem](/writing/2026/bring-a-menu-not-a-problem/) — how to escalate a slipping launch as a choice, not a confession.
+- [The Escalation Menu: How to Bring Your VP a Decision, Not a Problem](/writing/2026/the-escalation-menu/) — three options, the one most people forget, and a copy-paste template.
 - [An estimate is a range, not a number](/writing/2026/an-estimate-is-a-range-not-a-number/) — the three-point estimate, and how I use it as a TPM.
 - [What a TPM system-design interview really tests](/writing/2026/what-a-tpm-system-design-interview-really-tests/) — altitude, not architecture, and four moves that show it.
 
 The full list is on the [writing](/writing/) page.
+
+## If you came from a carousel
+
+The slides from X, Instagram, and TikTok live at [visual guides](/x/), each with the short version and a link to the full write-up. Start with the [escalation menu](/x/escalation-menu/) or the [seven layers](/x/seven-layers/).
 
 ## If you want the person behind it
 
