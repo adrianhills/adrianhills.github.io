@@ -3,7 +3,7 @@ layout: page
 title: Start here
 eyebrow: AIPGM
 lede: You are in the right place. This is the home base for AI-assisted program management — the playbook, the essays, and the skills behind them.
-description: Start here for AIPGM. The AI-Assisted TPM playbook, essays on escalation, estimates, and TPM interviews, and a live catalog of program skills, by Adrian Hills.
+description: Start here for AIPGM. The AI-Assisted TPM playbook, essays on kickoff, staffing, escalation, estimates, and TPM interviews, and a live catalog of program skills, by Adrian Hills.
 permalink: /start/
 body_class: start
 hide_cta: false
@@ -20,8 +20,11 @@ The live catalog of skills that implement that system is at [adrianhills.github.
 
 ## If you want a usable idea this week
 
-Three short essays, each built to be used in a real meeting:
+Short essays, each built to be used in a real meeting:
 
+- [Front-Load: What I Do in a Program's First Two Weeks](/writing/2026/front-load-first-two-weeks/) — the five things I want answered before the build ramps up.
+- [Clear or Unclear? Score a Project Before You Staff It](/writing/2026/clear-or-unclear-project/) — a two-number diagnostic that decides what kind of team to ask for.
+- [The AI-Native Program Operating System](/writing/2026/ai-native-program-operating-system/) — seven gated flows, a claims ledger, and a five-day plan to build your own.
 - [Bring a menu, not a problem](/writing/2026/bring-a-menu-not-a-problem/) — how to escalate a slipping launch as a choice, not a confession.
 - [An estimate is a range, not a number](/writing/2026/an-estimate-is-a-range-not-a-number/) — the three-point estimate, and how I use it as a TPM.
 - [What a TPM system-design interview really tests](/writing/2026/what-a-tpm-system-design-interview-really-tests/) — altitude, not architecture, and four moves that show it.
