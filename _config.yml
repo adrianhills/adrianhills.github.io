@@ -1,19 +1,24 @@
 title: Adrian Hills
-description: "AI program management for TPMs — frameworks and AI workflows for running programs, from Adrian Hills (AIPGM)."
+tagline: AI-assisted program management
+description: Frameworks and AI workflows for running programs that ship. The AIPGM playbook and writing by technical program manager Adrian Hills.
 author:
   name: Adrian Hills
   twitter: aipgmhq
 email: adrianhills@gmail.com
 url: "https://adrianhills.github.io"
 baseurl: ""
+lang: en_US
+timezone: America/Los_Angeles
 
 permalink: /writing/:year/:slug/
 
 markdown: kramdown
+kramdown:
+  input: GFM
 highlighter: rouge
 
-# GitHub Pages safe plugins (jekyll-sitemap 1.4.0 is on the Pages whitelist:
-# https://pages.github.com/versions/ and pages-gem PLUGIN_WHITELIST)
+# GitHub Pages safe plugins (jekyll-sitemap is on the Pages whitelist:
+# https://pages.github.com/versions/)
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
@@ -31,6 +36,8 @@ social:
     - https://www.tiktok.com/@aipgmhq
     - https://github.com/adrianhills
 
+logo: /assets/images/og-default.png
+
 # Email signup (provider not chosen yet).
 # Replace signup_action with the form action URL from your provider, then
 # add any hidden fields that provider requires in _includes/signup.html.
@@ -40,11 +47,26 @@ social:
 #                email field name: email_address
 #   Mailchimp:   the action URL from the embedded form they generate
 #                email field name: EMAIL  (also add Mailchimp's hidden honeypot field)
+# While this is a PLACEHOLDER URL the form renders disabled.
 signup_action: "https://PLACEHOLDER.invalid/replace-with-provider-form-action"
 signup_email_field: "email"
 
-# Don't list raw assets (carousel mockups, scripts) in the sitemap.
 defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/images/og-default.png
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: page
+  # Don't list raw assets (carousel mockups, scripts) in the sitemap.
   - scope:
       path: "assets"
     values:
@@ -54,5 +76,10 @@ exclude:
   - README.md
   - Gemfile
   - Gemfile.lock
+  - assets/build_carousel.py
+  - assets/carousel
+  - assets/linkedin-option-b.svg
+  - assets/linkedin-option-c.svg
   - vendor
   - .bundle
+  - .claude

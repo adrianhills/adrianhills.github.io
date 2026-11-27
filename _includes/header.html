@@ -1,0 +1,20 @@
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="wordmark" href="{{ '/' | relative_url }}">
+      <span class="wordmark-mark" aria-hidden="true"></span>
+      <span class="wordmark-name">Adrian Hills</span>
+      <span class="wordmark-brand">AIPGM</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+    </button>
+    <nav id="site-nav" class="site-nav">
+      <a href="{{ '/playbook/' | relative_url }}" {% if page.url == '/playbook/' %}aria-current="page"{% endif %}>Playbook</a>
+      <a href="{{ '/writing/' | relative_url }}" {% if page.url == '/writing/' or page.layout == 'post' %}aria-current="page"{% endif %}>Writing</a>
+      <a href="{{ '/about/' | relative_url }}" {% if page.url == '/about/' %}aria-current="page"{% endif %}>About</a>
+      <a href="https://adrianhills.github.io/ai-pgm/">Skills</a>
+    </nav>
+  </div>
+</header>

@@ -1,0 +1,23 @@
+---
+layout: default
+---
+<article class="page-article">
+  <header class="page-header">
+    <div class="wrap-narrow">
+      {% if page.eyebrow %}<p class="eyebrow">{{ page.eyebrow }}</p>{% endif %}
+      <h1>{{ page.title }}</h1>
+      {% if page.lede %}<p class="lede">{{ page.lede }}</p>{% endif %}
+    </div>
+  </header>
+  <div class="section field field-mist">
+    <div class="page-content wrap-narrow prose">
+      {{ content }}
+    </div>
+  </div>
+</article>
+{% if page.show_signup %}
+  {% include signup.html %}
+{% endif %}
+{% unless page.hide_cta %}
+  {% include follow-cta.html %}
+{% endunless %}

@@ -1,0 +1,14 @@
+<section class="follow-cta" aria-labelledby="follow-cta-title">
+  <div class="wrap follow-cta-inner">
+    <div>
+      <p class="eyebrow">{{ include.eyebrow | default: 'AIPGM' }}</p>
+      <h2 id="follow-cta-title">{{ include.title | default: 'Follow along' }}</h2>
+      <p class="follow-cta-copy">{{ include.copy | default: 'Short, practical program management — frameworks, AI workflows, and the judgment calls that get launches out the door. New writing lives here first.' }}</p>
+    </div>
+    <div class="follow-cta-actions">
+      <p class="follow-label">Follow @aipgmhq</p>
+      {% include social-links.html %}
+      <p class="follow-note">An email list is next. Until then, the new pieces are on this site and on X, Instagram, and TikTok.</p>
+    </div>
+  </div>
+</section>

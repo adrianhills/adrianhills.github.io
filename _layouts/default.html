@@ -1,31 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
-  {% feed_meta %}
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   {% seo %}
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+  <link rel="icon" href="{{ '/assets/images/favicon.svg' | relative_url }}" type="image/svg+xml">
+  <link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="{{ '/feed.xml' | relative_url }}">
+  <meta name="theme-color" content="#ffffff">
+  <script>document.documentElement.classList.add('js');</script>
 </head>
-<body>
-  <header>
-    <a href="{{ '/' | relative_url }}" class="site-title">{{ site.title }}</a>
-    <nav class="nav-links">
-      <a href="{{ '/start/' | relative_url }}">Start</a>
-      <a href="{{ '/' | relative_url }}">Writing</a>
-      <a href="https://adrianhills.github.io/ai-pgm/">Skills</a>
-    </nav>
-  </header>
-  <main>
+<body class="{{ page.body_class }}{% if page.layout %} layout-{{ page.layout }}{% endif %}">
+  {% include header.html %}
+  <main id="main">
     {{ content }}
   </main>
-  <footer>
-    <p>© {{ 'now' | date: "%Y" }} {{ site.author.name | default: site.author }}</p>
-    <p class="footer-social">
-      <a href="https://x.com/aipgmhq" rel="me noopener" target="_blank">X</a>
-      <a href="https://www.instagram.com/aipgmhq/" rel="me noopener" target="_blank">Instagram</a>
-      <a href="https://www.tiktok.com/@aipgmhq" rel="me noopener" target="_blank">TikTok</a>
-    </p>
-  </footer>
+  {% include footer.html %}
 </body>
 </html>

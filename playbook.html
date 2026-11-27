@@ -1,0 +1,197 @@
+---
+layout: default
+title: The AI-Assisted TPM playbook
+description: Seven layers, autonomy by reversibility, a claims gate, and a five-day starter plan for building an AI-assisted program operating system. A playbook by Adrian Hills.
+eyebrow: Playbook
+permalink: /playbook/
+body_class: playbook
+---
+<article>
+  <header class="page-header">
+    <div class="wrap-narrow">
+    <p class="eyebrow">Playbook</p>
+    <h1>The AI-Assisted TPM</h1>
+    <p class="lede">Seven layers, the guardrails behind them, and a one-week plan to build your own operating system with an AI agent.</p>
+    </div>
+  </header>
+
+  <div class="section field field-canvas">
+  <div class="wrap-narrow prose">
+    <p>TPM work is gather, verify, and communicate. An agent can read your tracker, chat, docs, inbox, and calendar in parallel, in minutes. That is the easy win, and it is where most people stop.</p>
+    <p>The hard part is verify. A fluent, wrong fact in a status post costs more than a missed task. Most of the design effort belongs there. Then communicate: the agent drafts in your voice and stages it. You read it and press send. Every time.</p>
+    <p>Design for trust first and speed second. Speed follows once people stop double-checking your posts.</p>
+    <p>The examples below use Claude Code, but every layer maps to any agent that reads a rules file, runs tools, and can be scheduled. A longer companion essay on the twenty skills I built around this system is <a href="{{ '/writing/2026/ai-native-tpm-skills/' | relative_url }}">here</a>; the live catalog is the <a href="https://adrianhills.github.io/ai-pgm/">skills hub</a>.</p>
+  </div>
+  </div>
+
+  <section class="section field field-mist" aria-labelledby="layers-title">
+    <div class="wrap">
+      <div class="section-head wrap-narrow reset-wrap">
+        <p class="eyebrow">Foundation</p>
+        <h2 id="layers-title">Seven layers, built in this order</h2>
+      </div>
+      <ol class="layer-list">
+        <li>
+          <span class="layer-num">1</span>
+          <div>
+            <h3>Policy</h3>
+            <p>One rules file the agent reads every session. Start with ten hard rules, not a manifesto — how to scope a request, what it may write without asking, what counts as evidence, and your writing voice. Keep mechanics in skills so this file stays short enough to be obeyed.</p>
+          </div>
+        </li>
+        <li>
+          <span class="layer-num">2</span>
+          <div>
+            <h3>Memory</h3>
+            <p>Small notes that carry facts between sessions. One fact per note, with the why.</p>
+          </div>
+        </li>
+        <li>
+          <span class="layer-num">3</span>
+          <div>
+            <h3>Skills</h3>
+            <p>Repeatable flows with steps and a gate. Start with your most frequent weekly task.</p>
+          </div>
+        </li>
+        <li>
+          <span class="layer-num">4</span>
+          <div>
+            <h3>Subagents</h3>
+            <p>Parallel workers, one system each. A first use is a status sweep across three tools.</p>
+          </div>
+        </li>
+        <li>
+          <span class="layer-num">5</span>
+          <div>
+            <h3>Guardrails</h3>
+            <p>Scripts that run around each agent action and can stop it. A good first rule: the agent may only message you.</p>
+          </div>
+        </li>
+        <li>
+          <span class="layer-num">6</span>
+          <div>
+            <h3>Routines</h3>
+            <p>Scheduled runs that prepare your day. Start with one overnight morning brief.</p>
+          </div>
+        </li>
+        <li>
+          <span class="layer-num">7</span>
+          <div>
+            <h3>Evals</h3>
+            <p>Tests that keep skills from drifting. Turn your corrections into cases.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section field field-maroon" aria-labelledby="autonomy-title">
+    <div class="wrap">
+      <div class="section-head wrap-narrow reset-wrap">
+        <p class="eyebrow">Foundation</p>
+        <h2 id="autonomy-title">Set autonomy by reversibility</h2>
+        <p class="section-copy">Don't give an agent a single permission level. Match what it may do to how easy the action is to undo. After any approved batch, have it re-read every object it changed and report done or failed per item.</p>
+      </div>
+      <ol class="tier-grid">
+        <li>
+          <p class="tier-label">1 · Just do it</p>
+          <h3>Scoped to you</h3>
+          <p>Your local files, your branches, your own tickets.</p>
+        </li>
+        <li>
+          <p class="tier-label">2 · Standing go-ahead</p>
+          <h3>Recoverable writes</h3>
+          <p>Drafts of any kind, your own PRs, setting up a tracker column.</p>
+        </li>
+        <li>
+          <p class="tier-label">3 · Confirm first</p>
+          <h3>Others will see it</h3>
+          <p>Posting a staged draft, anything external, deletes and merges, items others own, bulk tracker edits.</p>
+        </li>
+        <li>
+          <p class="tier-label">4 · Blocked in code</p>
+          <h3>Never, by design</h3>
+          <p>Direct sends to anyone but you, destructive git commands, sharing that emails people, merges that skip review.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section field field-canvas" aria-labelledby="gate-title">
+    <div class="wrap-narrow">
+      <div class="section-head">
+        <p class="eyebrow">Keeping it honest</p>
+        <h2 id="gate-title">Build a claims gate before you automate</h2>
+        <p class="section-copy">Agents invent “done” claims more easily than any other kind of fact. Open each one live in the system of record. Verify once, after the content is final, rather than a check at every step.</p>
+      </div>
+      <ol class="steps">
+        <li>
+          <h3>Decompose</h3>
+          <p>Split the draft into a numbered list of atomic factual claims.</p>
+        </li>
+        <li>
+          <h3>Verify blind</h3>
+          <p>Give verifiers the claim list, never the draft, so prose cannot persuade them.</p>
+        </li>
+        <li>
+          <h3>Reconcile in a script</h3>
+          <p>Any contradiction blocks. Support needs agreement and a quoted source.</p>
+        </li>
+        <li>
+          <h3>Repair once</h3>
+          <p>One fix pass. Whatever still fails is cut, not argued.</p>
+        </li>
+        <li>
+          <h3>Keep the ledger</h3>
+          <p>Every verdict and source, for when someone asks.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section field field-sienna" aria-labelledby="plan-title">
+    <div class="wrap">
+      <div class="section-head wrap-narrow reset-wrap">
+        <p class="eyebrow">Start this week</p>
+        <h2 id="plan-title">A five-day starter plan</h2>
+        <p class="section-copy">Start small: one rules file, one flow, one routine. Then keep a list of every correction you make. That list is next month’s test suite.</p>
+      </div>
+      <ol class="day-plan">
+        <li>
+          <p class="day-label">Day 1</p>
+          <h3>Policy file</h3>
+          <p>Ten hard rules and your four autonomy tiers.</p>
+        </li>
+        <li>
+          <p class="day-label">Day 2</p>
+          <h3>Two guardrails</h3>
+          <p>Self-only messaging, and a destructive-command guard.</p>
+        </li>
+        <li>
+          <p class="day-label">Day 3</p>
+          <h3>One skill</h3>
+          <p>Package your most frequent weekly flow, with its gate.</p>
+        </li>
+        <li>
+          <p class="day-label">Day 4</p>
+          <h3>Claims ledger</h3>
+          <p>Source every fact, then one audit before anything is shared.</p>
+        </li>
+        <li>
+          <p class="day-label">Day 5</p>
+          <h3>One routine</h3>
+          <p>Schedule it overnight and score it for two weeks before adding another.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section field field-indigo">
+    <div class="wrap-narrow prose">
+      <h2>The short version</h2>
+      <p>Start small: one rules file, one flow, one routine.</p>
+      <p>Gate everything that reaches another person.</p>
+      <p>Measure what you keep, and retire what you don’t.</p>
+    </div>
+  </section>
+</article>
+{% include follow-cta.html %}

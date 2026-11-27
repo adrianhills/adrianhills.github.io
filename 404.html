@@ -1,12 +1,15 @@
 ---
 layout: default
 title: Page not found
-description: "That page isn't on Adrian Hills's site. Head to Start here or the writing index."
+description: That page is not on Adrian Hills’ site. Try the playbook, the writing, or start here.
 permalink: /404.html
-sitemap: false
+body_class: notfound
 ---
-<section class="error-page">
-  <p class="eyebrow">404</p>
-  <h1>Page not found</h1>
-  <p class="lede">That URL isn't on this site. The starting point is <a href="{{ '/start/' | relative_url }}">Start here</a>, or go to <a href="{{ '/' | relative_url }}">all writing</a>.</p>
+<section class="page-header">
+  <div class="wrap-narrow">
+    <p class="eyebrow">404</p>
+    <h1>This page isn’t here.</h1>
+    <p class="lede">It may have moved. Try the <a href="{{ '/start/' | relative_url }}">start here</a> page, the <a href="{{ '/playbook/' | relative_url }}">playbook</a>, or the <a href="{{ '/writing/' | relative_url }}">writing</a>.</p>
+  </div>
 </section>
+{% include follow-cta.html %}

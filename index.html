@@ -1,28 +1,110 @@
 ---
 layout: default
-title: AI Program Management for TPMs
-description: "Frameworks and AI workflows for technical program managers. Writing and tools from Adrian Hills (AIPGM)."
+title: AI-assisted program management
+description: Frameworks and AI workflows for running programs that ship. The AIPGM playbook and writing by technical program manager Adrian Hills.
+body_class: home
+permalink: /
 ---
-<section class="home-intro">
-  <h1>AI program management for TPMs</h1>
-  <p class="lede">I'm Adrian Hills. AIPGM is my practice of running programs with clear frameworks and AI workflows — planning, risk, decisions — and publishing the work. <a href="{{ '/start/' | relative_url }}">Start here</a> for the writing, the skills hub, and a way to get the next article.</p>
+<section class="hero field field-indigo">
+  <div class="wrap hero-inner">
+    <p class="eyebrow">AIPGM · Adrian Hills</p>
+    <h1>AI-assisted program management.</h1>
+    <p class="lede">Frameworks and workflows for running programs that ship — from the first plan to the last status update. The agent drafts. You own every word that goes out.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="{{ '/playbook/' | relative_url }}">Read the playbook</a>
+      <a class="btn btn-secondary" href="{{ '/writing/' | relative_url }}">Browse the writing</a>
+    </div>
+    <div class="hero-follow">Follow <span class="mono">@aipgmhq</span> on {% include social-links.html class="social-inline" %}</div>
+  </div>
 </section>
 
-<p class="page-title">Writing</p>
-<ul class="post-list">
-  {% for post in site.posts %}
-  <li>
-    <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-    <div class="meta">
-      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>
-      {% if post.tags.size > 0 %}
-        &middot;
-        {% for tag in post.tags %}<span class="tag">{{ tag }}</span>{% unless forloop.last %} {% endunless %}{% endfor %}
-      {% endif %}
+<section class="section field field-mist" aria-labelledby="paths-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Start here</p>
+      <h2 id="paths-title">Three ways in</h2>
     </div>
-    {% if post.description %}
-    <div class="excerpt">{{ post.description }}</div>
-    {% endif %}
-  </li>
-  {% endfor %}
-</ul>
+    <ul class="card-grid">
+      <li class="card">
+        <p class="card-kicker">Playbook</p>
+        <h3><a href="{{ '/playbook/' | relative_url }}">The AI-Assisted TPM</a></h3>
+        <p>Seven layers, autonomy by reversibility, a claims gate, and a five-day plan to build your own operating system with an AI agent.</p>
+      </li>
+      <li class="card">
+        <p class="card-kicker">Writing</p>
+        <h3><a href="{{ '/writing/' | relative_url }}">Essays on the work</a></h3>
+        <p>Escalation menus, estimates as ranges, the TPM system-design interview, and the philosophy behind twenty program skills.</p>
+      </li>
+      <li class="card">
+        <p class="card-kicker">Skills</p>
+        <h3><a href="https://adrianhills.github.io/ai-pgm/">The live skill catalog</a></h3>
+        <p>Claude Code skills that cover the program lifecycle, from kickoff to retrospective. Open the hub and see them run.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="section field field-maroon" aria-labelledby="frameworks-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">From the playbook</p>
+      <h2 id="frameworks-title">Build for trust first. Speed follows.</h2>
+      <p class="section-copy">TPM work is gather, verify, and communicate. Most people stop at gather. The hard part is making sure a fluent draft is also a true one — then sending it in your own voice.</p>
+    </div>
+    <ul class="feature-list">
+      <li>
+        <h3>Seven layers, in order</h3>
+        <p>Policy, memory, skills, subagents, guardrails, routines, and evals. Start with a short rules file, not a manifesto.</p>
+      </li>
+      <li>
+        <h3>Autonomy by reversibility</h3>
+        <p>The agent may just do work that is scoped to you. Anything other people will see waits for your yes. Direct sends are blocked in code.</p>
+      </li>
+      <li>
+        <h3>A claims gate</h3>
+        <p>Split a draft into facts, verify them blind, repair once, and cut what still fails. Keep a ledger for when someone asks.</p>
+      </li>
+    </ul>
+    <p class="section-link"><a href="{{ '/playbook/' | relative_url }}">Read the full playbook →</a></p>
+  </div>
+</section>
+
+<section class="section field field-canvas" aria-labelledby="writing-title">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">Writing</p>
+      <h2 id="writing-title">Recent essays</h2>
+    </div>
+    <ul class="post-list">
+      {% for post in site.posts %}
+      <li>
+        <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+        <div class="meta">
+          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%B %-d, %Y" }}</time>
+          {% if post.tags.size > 0 %}
+            <span aria-hidden="true"> · </span>
+            {% for tag in post.tags %}<span class="tag">{{ tag }}</span>{% endfor %}
+          {% endif %}
+        </div>
+        {% if post.description %}
+        <p class="excerpt">{{ post.description }}</p>
+        {% endif %}
+      </li>
+      {% endfor %}
+    </ul>
+    <p class="section-link"><a href="{{ '/writing/' | relative_url }}">All writing →</a></p>
+  </div>
+</section>
+
+<section class="section field field-sienna about-blurb" aria-labelledby="about-title">
+  <div class="wrap about-blurb-inner">
+    <div>
+      <p class="eyebrow">About</p>
+      <h2 id="about-title">A TPM writing in public</h2>
+      <p>I'm Adrian Hills, a technical program manager. I've run programs at Apple, Uber, Square, and Credit Karma. I write about what actually gets decisions made and launches out the door, and how AI is changing the job. Everything I publish here is free.</p>
+      <p class="section-link"><a href="{{ '/about/' | relative_url }}">More about me →</a></p>
+    </div>
+  </div>
+</section>
+
+{% include follow-cta.html title="Make this your home base" copy="Social posts point here. The playbook, the essays, and the skills hub all live on this site — follow @aipgmhq and start with whatever you need this week." %}

@@ -1,0 +1,35 @@
+---
+layout: page
+title: Start here
+eyebrow: AIPGM
+lede: You are in the right place. This is the home base for AI-assisted program management — the playbook, the essays, and the skills behind them.
+description: Start here for AIPGM. The AI-Assisted TPM playbook, essays on escalation, estimates, and TPM interviews, and a live catalog of program skills, by Adrian Hills.
+permalink: /start/
+body_class: start
+hide_cta: false
+show_signup: true
+---
+
+If you came from X, Instagram, or TikTok, start with one of these and stay as long as it's useful. Nothing here is behind a login.
+
+## If you want the operating system
+
+Read [The AI-Assisted TPM playbook](/playbook/). It covers the seven layers I build in order, how to set an agent's autonomy by reversibility, the claims gate that stops fluent-but-wrong status from going out, and a five-day plan to stand the first version up.
+
+The live catalog of skills that implement that system is at [adrianhills.github.io/ai-pgm](https://adrianhills.github.io/ai-pgm/).
+
+## If you want a usable idea this week
+
+Three short essays, each built to be used in a real meeting:
+
+- [Bring a menu, not a problem](/writing/2026/bring-a-menu-not-a-problem/) — how to escalate a slipping launch as a choice, not a confession.
+- [An estimate is a range, not a number](/writing/2026/an-estimate-is-a-range-not-a-number/) — the three-point estimate, and how I use it as a TPM.
+- [What a TPM system-design interview really tests](/writing/2026/what-a-tpm-system-design-interview-really-tests/) — altitude, not architecture, and four moves that show it.
+
+The full list is on the [writing](/writing/) page.
+
+## If you want the person behind it
+
+I'm Adrian Hills, a technical program manager. I've run programs at Apple, Uber, Square, and Credit Karma. [More about me](/about/).
+
+Follow [@aipgmhq](https://x.com/aipgmhq) on [X](https://x.com/aipgmhq), [Instagram](https://www.instagram.com/aipgmhq/), and [TikTok](https://www.tiktok.com/@aipgmhq). New writing is published here first.
