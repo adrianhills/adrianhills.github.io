@@ -10,7 +10,7 @@
       <span class="nav-toggle-bar"></span>
       <span class="nav-toggle-bar"></span>
     </button>
-    <nav id="site-nav" class="site-nav">
+    <nav id="site-nav" class="site-nav" aria-label="Primary">
       <a href="{{ '/playbook/' | relative_url }}" {% if page.url == '/playbook/' %}aria-current="page"{% endif %}>Playbook</a>
       <a href="{{ '/writing/' | relative_url }}" {% if page.url == '/writing/' or page.layout == 'post' %}aria-current="page"{% endif %}>Writing</a>
       <a href="{{ '/about/' | relative_url }}" {% if page.url == '/about/' %}aria-current="page"{% endif %}>About</a>
