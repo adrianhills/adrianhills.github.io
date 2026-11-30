@@ -1,0 +1,50 @@
+---
+layout: none
+permalink: /llms.txt
+sitemap: false
+---
+# Adrian Hills
+
+> Frameworks and AI workflows for running programs that ship. The AIPGM playbook and writing by technical program manager Adrian Hills.
+
+This is the home base for AIPGM, Adrian Hills's writing on AI-assisted program management. The playbook is the operating system. The essays are the practice. The visual guides are the short versions that accompany posts on X, Instagram, and TikTok. Adrian is a technical program manager based in San Francisco and posts as @aipgmhq.
+
+Base URL: {{ site.url }}{{ site.baseurl }}/
+
+A longer file with the full text of the essays is at {{ "/llms-full.txt" | absolute_url }}.
+
+## Start
+
+- [Start here]({{ "/start/" | absolute_url }}): {{ site.pages | where: "url", "/start/" | map: "description" | first }}
+
+## Playbook
+
+- [The AI-Assisted TPM playbook]({{ "/playbook/" | absolute_url }}): {{ site.pages | where: "url", "/playbook/" | map: "description" | first }}
+
+## Writing
+
+{% for post in site.posts -%}
+- [{{ post.title }}]({{ post.url | absolute_url }}): {{ post.description }}
+{% endfor %}
+## Visual guides
+
+{% assign xpages = site.pages | sort: "url" -%}
+{% for p in xpages -%}
+{% if p.url == '/x/' or p.url contains '/x/' -%}
+- [{{ p.title }}]({{ p.url | absolute_url }}): {{ p.description }}
+{% endif -%}
+{% endfor %}
+## About
+
+- [About Adrian Hills]({{ "/about/" | absolute_url }}): {{ site.pages | where: "url", "/about/" | map: "description" | first }}
+- [Privacy policy]({{ "/privacy/" | absolute_url }}): What this site collects and how to request deletion.
+- [Terms and disclaimer]({{ "/terms/" | absolute_url }}): Personal opinions, not professional advice, and copyright.
+
+## Optional
+
+- [Skills hub](https://adrianhills.github.io/ai-pgm/): The live catalog of Claude Code skills used to run programs.
+- [X @aipgmhq](https://x.com/aipgmhq)
+- [Instagram @aipgmhq](https://www.instagram.com/aipgmhq/)
+- [TikTok @aipgmhq](https://www.tiktok.com/@aipgmhq)
+- [GitHub](https://github.com/adrianhills)
+- [Atom feed]({{ "/feed.xml" | absolute_url }})

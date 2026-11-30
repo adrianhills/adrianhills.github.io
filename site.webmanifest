@@ -1,0 +1,23 @@
+{
+  "name": "Adrian Hills",
+  "short_name": "AIPGM",
+  "description": "Frameworks and AI workflows for running programs that ship. The AIPGM playbook and writing by technical program manager Adrian Hills.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "browser",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "lang": "en-US",
+  "icons": [
+    {
+      "src": "/assets/images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

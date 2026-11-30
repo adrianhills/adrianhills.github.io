@@ -61,7 +61,8 @@ img, svg { max-width: 100%; display: block; }
 a { color: var(--blue-link); text-decoration: none; }
 a:hover { text-decoration: underline; text-underline-offset: 3px; }
 a:focus-visible,
-button:focus-visible {
+button:focus-visible,
+input:focus-visible {
   outline: 2px solid var(--blue);
   outline-offset: 3px;
 }
@@ -78,7 +79,14 @@ button:focus-visible {
   font-weight: 600;
   font-size: var(--caption);
 }
-.skip-link:focus { top: 8px; color: #fff; }
+.skip-link:focus,
+.skip-link:focus-visible {
+  top: 8px;
+  color: #fff;
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+#main:focus { outline: none; }
 
 .wrap,
 .wrap-narrow {
@@ -190,9 +198,8 @@ button:focus-visible {
   font-weight: 400;
   letter-spacing: -0.01em;
 }
-.site-nav a:hover,
-.site-nav a[aria-current="page"] { color: var(--ink); text-decoration: none; opacity: 0.6; }
-.site-nav a[aria-current="page"] { opacity: 1; font-weight: 600; }
+.site-nav a:hover { color: var(--ink-soft); text-decoration: none; }
+.site-nav a[aria-current="page"] { color: var(--ink); text-decoration: none; font-weight: 600; }
 .nav-toggle {
   display: none;
   background: none;
@@ -280,7 +287,7 @@ button:focus-visible {
 }
 .btn:hover { text-decoration: none; }
 .btn-primary { background: var(--blue); color: #fff; }
-.btn-primary:hover { background: #0077ed; color: #fff; }
+.btn-primary:hover { background: #0060c0; color: #fff; }
 .btn-secondary {
   background: transparent;
   color: var(--ink);
@@ -748,6 +755,12 @@ button:focus-visible {
 .signup .signup-note {
   margin: 12px 0 0;
   font-size: var(--caption);
+}
+.signup-consent {
+  margin: 12px 0 0;
+  font-size: 14px;
+  color: var(--ink-soft);
+  max-width: 40rem;
 }
 .visually-hidden {
   position: absolute;

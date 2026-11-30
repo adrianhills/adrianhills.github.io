@@ -31,6 +31,7 @@
     <input id="signup-email" type="email" name="{{ signup_email_name }}" autocomplete="email" required placeholder="you@example.com"{% if signup_is_placeholder %} disabled{% endif %}>
     <button type="submit"{% if signup_is_placeholder %} disabled{% endif %}>Subscribe</button>
   </form>
+  <p class="signup-consent">By subscribing, you agree to receive occasional emails from Adrian Hills about AIPGM. Every email includes an unsubscribe link. Read the <a href="{{ '/privacy/' | relative_url }}">privacy policy</a>.</p>
   {% if signup_is_placeholder %}
   <p class="signup-note">Signup isn't connected yet. The form is ready — set the provider action URL in _config.yml when you pick one.</p>
   {% endif %}
