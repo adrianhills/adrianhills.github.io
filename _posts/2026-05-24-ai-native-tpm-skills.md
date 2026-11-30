@@ -95,7 +95,7 @@ The PMI view shows lifecycle coverage. Day to day I group them by the job they d
 
 **comms** — Unified stakeholder comms. One technical update in, four outputs out — engineering Slack, exec summary, customer-facing changelog, all-hands blurb — each calibrated to its audience and formatted for its channel, no wall-of-text Slack threads. Also triages the Slack inbox and drafts recognition and change-management posts, so everything outbound runs through one skill.
 
-**zoom-meeting-summary** — Converts raw meeting notes or a transcript into a structured summary: decisions made, action items with owners and dates, open questions. Gets the artifact out of the meeting and into the tracker in under five minutes.
+**zoom-meeting-summary** — Converts raw meeting notes or a transcript into a structured summary: decisions made, action items with owners and dates, open questions. Gets the artifact out of the meeting and into the tracker in under five minutes. The gated version I actually run after the meeting — transcript, ledger, verifier, then staged writes — is in [Meeting Notes to Execution](/writing/2026/meeting-notes-to-execution/).
 
 ---
 

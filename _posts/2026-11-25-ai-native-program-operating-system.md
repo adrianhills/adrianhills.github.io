@@ -63,7 +63,7 @@ The weekly loop is one flow. I packed six others the same way, because the rest 
 
 **1. Status update.** A staged update in my voice. The gate is a claims ledger plus one audit. Any claim that something shipped or closed gets opened live in the system of record. Shipped status comes from ticket history, never from chat or memory.
 
-**2. Meeting to action.** Decisions, owners, dates, and drafts, checked against the full transcript — not the auto-summary. A verifier that never sees the draft checks every owner and date against a quote. A room microphone label is not a person, and it never becomes a task owner.
+**2. Meeting to action.** Decisions, owners, dates, and drafts, checked against the full transcript — not the auto-summary. A verifier that never sees the draft checks every owner and date against a quote. A room microphone label is not a person, and it never becomes a task owner. I walk through the five steps, and the gate, in [Meeting Notes to Execution](/writing/2026/meeting-notes-to-execution/).
 
 **3. Launch kickoff.** Channel, pre-read, milestones, owners confirmed first. Team-visible writes wait for my yes. The agent searches for an existing project before it creates a new one.
 

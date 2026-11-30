@@ -63,3 +63,7 @@ what-a-tpm-system-design-interview-really-tests:
 ai-native-tpm-skills:
   lead: /assets/images/og-twenty-skills.png
   lead_alt: "AI compresses execution so judgment becomes the job. Twenty skills across program setup, execution, decision-making, communications, review and learning, and business and strategy."
+
+meeting-notes-to-execution:
+  lead: /assets/images/og-meeting-notes-to-execution.png
+  lead_alt: "Don't file the auto-summary. File the decisions, owners, and dates. Five steps from transcript to execution, with a gate: every owner and date checked against a quote."

@@ -55,7 +55,7 @@ I also search for work that already exists. A kickoff that creates a second proj
 
 Then I write a pre-read. It is short on inspiration and long on open questions. The questions are the point. A kickoff meeting that starts the conversation from zero has already wasted the room.
 
-The kickoff itself is 30 minutes, with three to five items, not a tour of a deck. I want the room to leave having locked answers, or having named the person and the date for the answers we could not lock. If we need a longer meeting, that is a signal the pre-read was not used, or the program is still a slogan.
+The kickoff itself is 30 minutes, with three to five items, not a tour of a deck. I want the room to leave having locked answers, or having named the person and the date for the answers we could not lock. If we need a longer meeting, that is a signal the pre-read was not used, or the program is still a slogan. How I turn that meeting into a ledger of decisions, owners, and dates — and stop an auto-summary from inventing them — is in [Meeting Notes to Execution](/writing/2026/meeting-notes-to-execution/).
 
 ## Days 5 to 10: install the rhythm before the build ramps
 
