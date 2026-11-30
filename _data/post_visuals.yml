@@ -1,0 +1,65 @@
+the-escalation-menu:
+  lead: /assets/x/escalation-menu/og.png
+  lead_alt: "Cover: Never bring your VP a problem. Bring a menu. Launch slipping? Hold the date and cut scope, hold scope and move the date, or accept the miss and name the cost."
+  visual_guide: /x/escalation-menu/
+  visual_guide_title: "Never bring your VP a problem. Bring a menu."
+  visual_guide_blurb: "Four slides — the three options, the parts every escalation needs, and a template you can copy."
+  figures:
+    - src: /assets/x/escalation-menu/01.png
+      alt: "Cover: Never bring your VP a problem. Bring a menu. Launch slipping? Hold the date and cut scope, hold scope and move the date, or accept the miss and name the cost."
+      caption: "The three-option menu. Most people forget option 3."
+    - src: /assets/x/escalation-menu/02.png
+      alt: "Every escalation needs three parts: what changed and when, what it costs if we wait, and the decision you need."
+      caption: "Every escalation needs what changed and when, what it costs if nobody decides, and the specific decision you need."
+    - src: /assets/x/escalation-menu/03.png
+      alt: "The menu: each option and what you trade. Option 3, accept the miss and name the cost, is the one people skip."
+      caption: "Write the three options in this order. Naming the cost turns a miss into a shared decision."
+    - src: /assets/x/escalation-menu/04.png
+      alt: "A copyable escalation template: what changed, cost of waiting, three options, and the ask with a recommendation."
+      caption: "A one-page template: the delta, the costs, the menu, and an ask with a recommendation."
+
+ai-native-program-operating-system:
+  lead: /assets/x/seven-layers/og.png
+  lead_alt: "Cover: Agents are layer 4 of 7. The build order, and the smallest first step for each layer: Policy marked start here, Subagents marked where most start."
+  visual_guide: /x/seven-layers/
+  visual_guide_title: "Agents are layer 4 of 7."
+  visual_guide_blurb: "The seven layers I build, in order, with the smallest first step for each."
+  related:
+    - url: /x/claims-gate/
+      title: The claims gate
+    - url: /x/autonomy-tiers/
+      title: Autonomy by reversibility
+    - url: /x/status-prompt/
+      title: The status prompt
+    - url: /x/failure-modes/
+      title: Six failure modes
+  figures:
+    - src: /assets/x/seven-layers/01.png
+      alt: "Cover: Everyone starts with agents. Agents are layer 4 of 7. A stack of seven layers with Policy marked start here and Subagents marked where most start."
+      caption: "Most people start at layer 4. I start with policy."
+    - src: /assets/x/seven-layers/02.png
+      alt: "The seven layers in build order, each with its smallest first step: policy, memory, skills, subagents, guardrails, routines, evals."
+      caption: "The seven layers, in build order, with the smallest first step for each."
+    - src: /assets/x/seven-layers/07.png
+      alt: "Start this week: a five-day plan, from a policy file on day 1 to one scored overnight routine on day 5."
+      caption: "A five-day plan: a policy file on day 1, one scored overnight routine on day 5."
+
+front-load-first-two-weeks:
+  lead: /assets/images/og-front-load.png
+  lead_alt: "The first two weeks decide whether it ships. Leave with five things you can defend: an outcome and a date, what is fixed and flexible, named owners, a first view of the critical path, and a written picture of failure."
+
+clear-or-unclear-project:
+  lead: /assets/images/og-clear-or-unclear.png
+  lead_alt: "Score a project before you staff it. A two-by-two of outcome and method clarity: staff to a plan, staff like discovery, a hammer looking for a nail, or the danger quadrant."
+
+an-estimate-is-a-range-not-a-number:
+  lead: /assets/images/og-estimate-is-a-range.png
+  lead_alt: "An estimate is a range, not a number. Ask for three points: optimistic, most likely, and pessimistic. A symmetric estimate finishes on time only half the time."
+
+what-a-tpm-system-design-interview-really-tests:
+  lead: /assets/images/og-tpm-interview-altitude.png
+  lead_alt: "It isn't your architecture. It's altitude. Four moves: ask what success means, break the system at its seams, say what breaks at 2x and 10x, and land every tradeoff as a decision with an owner and a date."
+
+ai-native-tpm-skills:
+  lead: /assets/images/og-twenty-skills.png
+  lead_alt: "AI compresses execution so judgment becomes the job. Twenty skills across program setup, execution, decision-making, communications, review and learning, and business and strategy."

@@ -16,6 +16,12 @@
   - Buttondown: https://buttondown.com/api/emails/embed-subscribe/YOUR_USERNAME
   - ConvertKit / Kit: https://app.convertkit.com/forms/FORM_ID/subscriptions
   - Mailchimp: the action attribute from the embed code Mailchimp gives you
+
+  Pass compact=true for the sidebar slot. Pass input_id / section_id if
+  the form appears more than once on a page.
+
+  While signup_action is still a placeholder, the public form is hidden and
+  replaced with a follow-on-X fallback. Do not show internal setup notes.
 {% endcomment %}
 {% assign signup_action = site.signup_action | default: "https://PLACEHOLDER.invalid/replace-with-provider-form-action" %}
 {% assign signup_email_name = site.signup_email_field | default: "email" %}
@@ -23,16 +29,29 @@
 {% if signup_action contains "PLACEHOLDER" %}
   {% assign signup_is_placeholder = true %}
 {% endif %}
-<section class="signup" id="signup">
+{% if include.compact %}
+  {% assign signup_section_id = include.section_id | default: "signup" %}
+  {% assign signup_input_id = include.input_id | default: "signup-email-sidebar" %}
+{% else %}
+  {% assign signup_section_id = include.section_id | default: "signup" %}
+  {% assign signup_input_id = include.input_id | default: "signup-email" %}
+{% endif %}
+<section class="signup{% if include.compact %} signup-compact{% endif %}" id="{{ signup_section_id }}">
+  {% if signup_is_placeholder %}
+  <h2>New writing</h2>
+  <p class="signup-fallback">Follow <a href="https://x.com/aipgmhq" rel="me noopener">@aipgmhq on X</a> for new posts.</p>
+  {% else %}
   <h2>Get the next article</h2>
+  {% if include.compact %}
+  <p>New writing on AI program management, sent to your inbox.</p>
+  {% else %}
   <p>New writing on AI program management, sent to your inbox. No agency, no feed to please.</p>
-  <form class="signup-form" action="{{ signup_action }}" method="post" accept-charset="utf-8"{% if signup_is_placeholder %} data-signup-placeholder="true"{% endif %}>
-    <label class="visually-hidden" for="signup-email">Email address</label>
-    <input id="signup-email" type="email" name="{{ signup_email_name }}" autocomplete="email" required placeholder="you@example.com"{% if signup_is_placeholder %} disabled{% endif %}>
-    <button type="submit"{% if signup_is_placeholder %} disabled{% endif %}>Subscribe</button>
+  {% endif %}
+  <form class="signup-form" action="{{ signup_action }}" method="post" accept-charset="utf-8">
+    <label class="visually-hidden" for="{{ signup_input_id }}">Email address</label>
+    <input id="{{ signup_input_id }}" type="email" name="{{ signup_email_name }}" autocomplete="email" required placeholder="you@example.com">
+    <button type="submit">Subscribe</button>
   </form>
   <p class="signup-consent">By subscribing, you agree to receive occasional emails from Adrian Hills about AIPGM. Every email includes an unsubscribe link. Read the <a href="{{ '/privacy/' | relative_url }}">privacy policy</a>.</p>
-  {% if signup_is_placeholder %}
-  <p class="signup-note">Signup isn't connected yet. The form is ready — set the provider action URL in _config.yml when you pick one.</p>
   {% endif %}
 </section>

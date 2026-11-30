@@ -1,0 +1,44 @@
+<aside class="site-sidebar" aria-label="Learn more">
+  <p class="sidebar-kicker">Learn more</p>
+  <nav class="sidebar-nav">
+    <ul>
+      <li>
+        <a href="{{ '/start/' | relative_url }}" {% if page.url == '/start/' %}aria-current="page"{% endif %}>
+          <span class="sidebar-link-title">Start here</span>
+          <span class="sidebar-link-desc">The playbook, the essays, and the skills, in one place.</span>
+        </a>
+      </li>
+      <li>
+        <a href="{{ '/playbook/' | relative_url }}" {% if page.url == '/playbook/' %}aria-current="page"{% endif %}>
+          <span class="sidebar-link-title">The Playbook</span>
+          <span class="sidebar-link-desc">Seven layers, a claims gate, and a five-day plan to stand it up.</span>
+        </a>
+      </li>
+      <li>
+        <a href="{{ '/x/' | relative_url }}" {% if page.url contains '/x/' %}aria-current="page"{% endif %}>
+          <span class="sidebar-link-title">Visual guides</span>
+          <span class="sidebar-link-desc">Short frameworks you can use without reading a whole article.</span>
+        </a>
+      </li>
+      <li>
+        <a href="{{ '/about/' | relative_url }}" {% if page.url == '/about/' %}aria-current="page"{% endif %}>
+          <span class="sidebar-link-title">About</span>
+          <span class="sidebar-link-desc">A TPM writing in public about programs that ship.</span>
+        </a>
+      </li>
+      <li>
+        <a href="{{ '/feed.xml' | relative_url }}">
+          <span class="sidebar-link-title">RSS feed</span>
+          <span class="sidebar-link-desc">New writing, in your reader.</span>
+        </a>
+      </li>
+    </ul>
+  </nav>
+  <p class="sidebar-kicker">Follow @aipgmhq</p>
+  <ul class="sidebar-social">
+    <li><a href="https://x.com/aipgmhq" rel="me noopener">X</a></li>
+    <li><a href="https://www.instagram.com/aipgmhq/" rel="me noopener">Instagram</a></li>
+    <li><a href="https://www.tiktok.com/@aipgmhq" rel="me noopener">TikTok</a></li>
+  </ul>
+  {% include signup.html compact=true %}
+</aside>

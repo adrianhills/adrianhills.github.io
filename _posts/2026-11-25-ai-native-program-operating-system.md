@@ -6,6 +6,7 @@ description: "TPM work is gather, verify, and communicate. Here is the operating
 tags: [tpm, ai, tools, program-management]
 slug: ai-native-program-operating-system
 published: true
+image: /assets/x/seven-layers/og.png
 ---
 
 I don't ask an AI to write my status update.

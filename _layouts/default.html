@@ -39,7 +39,12 @@
 <body class="{{ page.body_class }}{% if page.layout %} layout-{{ page.layout }}{% endif %}">
   {% include header.html %}
   <main id="main" tabindex="-1">
-    {{ content }}
+    <div class="site-shell">
+      <div class="site-primary">
+        {{ content }}
+      </div>
+      {% include sidebar.html %}
+    </div>
   </main>
   {% include footer.html %}
 </body>

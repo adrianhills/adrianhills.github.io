@@ -4,6 +4,7 @@ title: "An estimate is a range, not a number"
 date: 2026-11-20
 description: "A task duration is a distribution, not a single date. How I use the three-point estimate — and why a symmetric estimate finishes on time only half the time."
 tags: [tpm, planning, program-management]
+image: /assets/images/og-estimate-is-a-range.png
 ---
 
 Your estimate isn't a number. It's a range.

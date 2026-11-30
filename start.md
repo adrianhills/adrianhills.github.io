@@ -7,7 +7,7 @@ description: Start here for AIPGM. The AI-Assisted TPM playbook, essays on kicko
 permalink: /start/
 body_class: start
 hide_cta: false
-show_signup: true
+show_signup: false
 ---
 
 If you came from X, Instagram, or TikTok, start with one of these and stay as long as it's useful. Nothing here is behind a login.

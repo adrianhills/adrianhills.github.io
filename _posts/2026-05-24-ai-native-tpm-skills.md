@@ -4,6 +4,7 @@ title: "20 AI Skills I Built to Run Programs. Here's the Philosophy Behind Them.
 date: 2026-05-24
 description: "I built 20 Claude Code skills that cover the full program management lifecycle — kickoff to retrospective. Why I built them, how they work, and what changed."
 tags: [tpm, ai, tools, program-management]
+image: /assets/images/og-twenty-skills.png
 ---
 
 I didn't set out to build 20 tools.

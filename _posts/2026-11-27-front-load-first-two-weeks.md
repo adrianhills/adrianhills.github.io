@@ -6,6 +6,7 @@ description: "A program's first two weeks decide whether it ships. Here's the fr
 tags: [tpm, program-management, planning]
 slug: front-load-first-two-weeks
 published: true
+image: /assets/images/og-front-load.png
 ---
 
 A program's first two weeks decide whether it ships. Here's what I do in them.

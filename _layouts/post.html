@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+{% assign vis = site.data.post_visuals[page.slug] %}
 <article class="post" itemscope itemtype="https://schema.org/BlogPosting">
   <header class="page-header">
     <div class="wrap-narrow">
@@ -19,13 +20,42 @@ layout: default
     </div>
   </header>
   <div class="section field field-canvas">
+    {% if vis.lead %}
+    <figure class="post-hero wrap-narrow">
+      <img src="{{ vis.lead | relative_url }}" alt="{{ vis.lead_alt | escape }}" width="1200" height="630">
+    </figure>
+    {% endif %}
+    {% if vis.figures %}
+    <div class="post-figures wrap-narrow" aria-label="Visual story">
+      {% for fig in vis.figures %}
+      <figure>
+        <img src="{{ fig.src | relative_url }}" alt="{{ fig.alt | escape }}" width="1080" height="1350"{% if forloop.first %} loading="eager"{% else %} loading="lazy"{% endif %}>
+        {% if fig.caption %}<figcaption>{{ fig.caption }}</figcaption>{% endif %}
+      </figure>
+      {% endfor %}
+    </div>
+    {% endif %}
     <div class="post-content wrap-narrow prose" itemprop="articleBody">
       {{ content }}
     </div>
+    {% if vis.visual_guide %}
+    <aside class="visual-guide-block wrap-narrow">
+      <p class="sidebar-kicker">Visual guide</p>
+      <p class="visual-guide-title"><a href="{{ vis.visual_guide | relative_url }}">{{ vis.visual_guide_title }}</a></p>
+      {% if vis.visual_guide_blurb %}<p class="visual-guide-blurb">{{ vis.visual_guide_blurb }}</p>{% endif %}
+      {% if vis.related %}
+      <p class="visual-guide-related-label">Related guides</p>
+      <ul class="visual-guide-related">
+        {% for rel in vis.related %}
+        <li><a href="{{ rel.url | relative_url }}">{{ rel.title }}</a></li>
+        {% endfor %}
+      </ul>
+      {% endif %}
+    </aside>
+    {% endif %}
     <nav class="post-nav wrap-narrow">
       <a href="{{ '/writing/' | relative_url }}">← All writing</a>
     </nav>
   </div>
 </article>
-{% include signup.html %}
 {% include follow-cta.html %}

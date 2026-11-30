@@ -4,6 +4,7 @@ title: "What a TPM system-design interview really tests"
 date: 2026-11-25
 description: "It isn't your architecture. It's altitude: whether a hiring team would put you in a design review with their staff engineers and trust what comes out. Four moves that show it."
 tags: [tpm, interviews, career]
+image: /assets/images/og-tpm-interview-altitude.png
 ---
 
 TPM system design interviews aren't testing your architecture. They're testing altitude.

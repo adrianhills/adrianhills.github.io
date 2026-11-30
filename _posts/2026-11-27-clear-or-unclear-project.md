@@ -6,6 +6,7 @@ description: "Before you staff a program, score how clear the outcomes and metho
 tags: [tpm, program-management, staffing]
 slug: clear-or-unclear-project
 published: true
+image: /assets/images/og-clear-or-unclear.png
 ---
 
 Is your project clear or unclear? Score it before you staff it.
