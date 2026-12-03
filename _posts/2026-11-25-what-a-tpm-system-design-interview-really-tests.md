@@ -41,4 +41,6 @@ You can talk through the constraints — consistency, access patterns, operation
 
 If you walk out having drawn a perfect system and no decisions, you failed the interview you were actually in.
 
-I write more about the operating system around decisions and AI-assisted program work in [the playbook](/playbook/).
+There is often a second question in the same loop: how do you use AI? It is the same test in a different room. They are not asking for a tool list. They are asking whether they can trust what comes out. I walk through how I answer that — by showing an artifact, not describing one — in [How Do You Use AI? Show an Artifact, Don't Describe One](/writing/2026/how-do-you-use-ai/).
+
+I write more about the operating system around decisions and AI-assisted program work in [The AI-Native Program Operating System](/writing/2026/ai-native-program-operating-system/) and in [the playbook](/playbook/).

@@ -28,12 +28,14 @@ Short essays, each built to be used in a real meeting:
 - [The Escalation Menu: How to Bring Your VP a Decision, Not a Problem](/writing/2026/the-escalation-menu/) — three options, the one most people forget, and a copy-paste template.
 - [An estimate is a range, not a number](/writing/2026/an-estimate-is-a-range-not-a-number/) — the three-point estimate, and how I use it as a TPM.
 - [What a TPM system-design interview really tests](/writing/2026/what-a-tpm-system-design-interview-really-tests/) — altitude, not architecture, and four moves that show it.
+- [Meeting Notes to Execution: From Transcript to Owners and Dates](/writing/2026/meeting-notes-to-execution/) — don't file the auto-summary; file the decisions, owners, and dates.
+- [How Do You Use AI? Show an Artifact, Don't Describe One](/writing/2026/how-do-you-use-ai/) — walk into the AI question with evidence, not a tool list.
 
 The full list is on the [writing](/writing/) page.
 
 ## If you came from a carousel
 
-The slides from X, Instagram, and TikTok live at [visual guides](/x/), each with the short version and a link to the full write-up. Start with the [escalation menu](/x/escalation-menu/) or the [seven layers](/x/seven-layers/).
+The slides from X, Instagram, and TikTok live at [visual guides](/x/), each with the short version and a link to the full write-up. Start with the [escalation menu](/x/escalation-menu/), the [seven layers](/x/seven-layers/), or [show an artifact](/x/show-an-artifact/).
 
 ## If you want the person behind it
 

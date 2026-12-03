@@ -124,6 +124,8 @@ Start small: one rules file, one flow, one routine. Gate everything that reaches
 
 The tools run. The agents draft. I own what goes out.
 
+If a hiring loop asks how you use this, don't describe the system. Show an artifact it produced. I wrote about walking into that question with evidence, not a tool list, in [How Do You Use AI? Show an Artifact, Don't Describe One](/writing/2026/how-do-you-use-ai/).
+
 ---
 
 *The 20 skills behind this system, and a day of them running on events and on a schedule, are at [adrianhills.github.io/ai-pgm](https://adrianhills.github.io/ai-pgm/). More writing at [adrianhills.github.io](https://adrianhills.github.io).*

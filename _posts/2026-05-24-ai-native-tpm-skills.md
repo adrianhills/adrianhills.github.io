@@ -149,7 +149,7 @@ The TPM role is being rewritten by AI — not eliminated, rewritten. The executi
 
 ## Building in public
 
-All of these skills are part of an ongoing project to build AI-native program management tooling and share it publicly. The goal is not to have a portfolio — it's to have proof. Anyone can say they work with AI. Fewer people can open a terminal and show you twenty tools doing the work. The catalog is live — every skill, the chains they form, and a day of them running on events and on a schedule — at [adrianhills.github.io/ai-pgm](https://adrianhills.github.io/ai-pgm/).
+All of these skills are part of an ongoing project to build AI-native program management tooling and share it publicly. The goal is not to have a portfolio — it's to have proof. Anyone can say they work with AI. Fewer people can open a terminal and show you twenty tools doing the work. That is also how I answer the interview question: I walk in with an artifact, not a tool list. I wrote that up in [How Do You Use AI? Show an Artifact, Don't Describe One](/writing/2026/how-do-you-use-ai/). The catalog is live — every skill, the chains they form, and a day of them running on events and on a schedule — at [adrianhills.github.io/ai-pgm](https://adrianhills.github.io/ai-pgm/).
 
 If you're a senior leader hiring for a TPM role, or you're at an early-stage company figuring out how to scale program management without scaling headcount in lockstep, I'm happy to walk through how these work in practice.
 

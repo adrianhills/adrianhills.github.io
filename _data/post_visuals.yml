@@ -67,3 +67,30 @@ ai-native-tpm-skills:
 meeting-notes-to-execution:
   lead: /assets/images/og-meeting-notes-to-execution.png
   lead_alt: "Don't file the auto-summary. File the decisions, owners, and dates. Five steps from transcript to execution, with a gate: every owner and date checked against a quote."
+
+how-do-you-use-ai:
+  lead: /assets/x/show-an-artifact/og.png
+  lead_alt: "How do you use AI? Show an artifact, don't describe one. Walk in with evidence they can see."
+  visual_guide: /x/show-an-artifact/
+  visual_guide_title: "Show an artifact, don't describe one."
+  visual_guide_blurb: "Four slides — what to walk in with, how to walk through it, and the test behind the question."
+  related:
+    - url: /x/seven-layers/
+      title: Agents are layer 4 of 7
+    - url: /x/claims-gate/
+      title: The claims gate
+    - url: /x/status-prompt/
+      title: The status prompt
+  figures:
+    - src: /assets/x/show-an-artifact/01.png
+      alt: "Cover: How do you use AI? Show an artifact, don't describe one. The question sounds like a tools question. It is not."
+      caption: "The question sounds like a tools question. It is not."
+    - src: /assets/x/show-an-artifact/02.png
+      alt: "Don't describe a tool. Bring one of these: a gated status, a meeting ledger of decisions, owners, and dates, or an escalation menu."
+      caption: "One artifact is enough: a gated status, a meeting ledger, or an escalation menu."
+    - src: /assets/x/show-an-artifact/03.png
+      alt: "Walk through it this way: show the artifact first, say what the agent did and what you refused to let it do, point at the gate, and land it as a way of working. If you cannot open it, do not describe it."
+      caption: "Show the page first. Then say what the agent did, what you refused, and where the gate sits."
+    - src: /assets/x/show-an-artifact/04.png
+      alt: "They are not asking for a tool list. They want to trust what comes out. The tools run. The agents draft. You own what goes out."
+      caption: "The tools run. The agents draft. You own what goes out. The artifact is how they can see it."
